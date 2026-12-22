@@ -1,0 +1,141 @@
+{
+  "monthly_error": {
+    "Prophet, summed per month": {
+      "1": 0.0373940934370844,
+      "2": 0.046202642451777354,
+      "3": 0.05102835619334721
+    },
+    "Same as last month": {
+      "1": 0.04074783128178815,
+      "2": 0.05504451290379164,
+      "3": 0.07432599081519216
+    },
+    "Step by step": {
+      "1": 0.0416985257450453,
+      "2": 0.0512396709767204,
+      "3": 0.057500964736873314
+    }
+  },
+  "monthly_bias": {
+    "Prophet, summed per month": 0.01845986343277415,
+    "Same as last month": 0.0020184147023733444,
+    "Step by step": 0.01968295021704893
+  },
+  "latest_monthly_in_range": 7,
+  "latest_monthly_example": {
+    "month": "2025-12-01",
+    "months_ahead": 3,
+    "last_month_per_day": 74.66839955886987,
+    "without_season": 69.30817550237172,
+    "monthly_growth": 0.01172703401972286,
+    "after_growth": 71.77521974700251,
+    "seasonal_effect": -0.06764310679008723,
+    "per_day": 66.92012089277404,
+    "forecast": 2074.5237476759953,
+    "service": "Dermatology",
+    "actual": 2089,
+    "method": "Step by step",
+    "error": -0.006929752189566596,
+    "low": 1898.600751475615,
+    "high": 2250.4467438763754
+  },
+  "rows": 4384,
+  "test_days": 336,
+  "full_day_share": 0.36160714285714285,
+  "accuracy": {
+    "Same weekday average": {
+      "error": 0.15213223857923103,
+      "bias": -0.05723948348826269,
+      "error_holidays": 0.5492709904474611,
+      "bias_full_days": -0.17624089228862627,
+      "error_bookings": 0.09688331323802415,
+      "in_80_range": null
+    },
+    "Prophet": {
+      "error": 0.1416763939044028,
+      "bias": -0.04852903567904676,
+      "error_holidays": 0.5115722006583419,
+      "bias_full_days": -0.1667878683620656,
+      "error_bookings": 0.0976547253407295,
+      "in_80_range": 0.7358630952380952
+    },
+    "Prophet + holidays": {
+      "error": 0.13053157158988243,
+      "bias": -0.04802270508500861,
+      "error_holidays": 0.2654538578306383,
+      "bias_full_days": -0.1740443970417922,
+      "error_bookings": 0.0879014307095341,
+      "in_80_range": 0.6316964285714286
+    },
+    "Prophet + holidays + full days": {
+      "error": 0.12433763636122806,
+      "bias": 0.015074570652319208,
+      "error_holidays": 0.24774373719010714,
+      "bias_full_days": -0.08240091887845968,
+      "error_bookings": 0.08219409272790043,
+      "in_80_range": 0.8199404761904762
+    },
+    "Best possible": {
+      "error": 0.11780746879720079,
+      "bias": null,
+      "error_holidays": null,
+      "bias_full_days": null,
+      "error_bookings": null,
+      "in_80_range": null
+    }
+  },
+  "capacity": {
+    "General practice": {
+      "demand": 46315,
+      "capacity": 47917,
+      "lost": 2544,
+      "idle": 4146,
+      "lost: Prophet + holidays": 713.4830175930718,
+      "lost: Prophet + holidays + full days": 2703.462223915341
+    },
+    "Dermatology": {
+      "demand": 22961,
+      "capacity": 23862,
+      "lost": 1386,
+      "idle": 2287,
+      "lost: Prophet + holidays": 587.0006396842177,
+      "lost: Prophet + holidays + full days": 2005.1115098320395
+    },
+    "Physiotherapy": {
+      "demand": 22181,
+      "capacity": 26528,
+      "lost": 394,
+      "idle": 4741,
+      "lost: Prophet + holidays": 271.4110997281596,
+      "lost: Prophet + holidays + full days": 565.6177458889977
+    },
+    "Mental health": {
+      "demand": 19131,
+      "capacity": 18528,
+      "lost": 1762,
+      "idle": 1159,
+      "lost: Prophet + holidays": 459.07766931268236,
+      "lost: Prophet + holidays + full days": 2287.0709553463093
+    }
+  },
+  "capacity_total": {
+    "demand": 110588.0,
+    "capacity": 116835.0,
+    "lost": 6086.0,
+    "idle": 12333.0,
+    "lost: Prophet + holidays": 2030.9724263181315,
+    "lost: Prophet + holidays + full days": 7561.262434982687
+  },
+  "lost_after_planning": {
+    "Current slots": 6086,
+    "Prophet + holidays": 5436,
+    "Prophet + holidays + full days": 5353,
+    "Best possible": 5191
+  },
+  "error_by_service": {
+    "Dermatology": 0.14396920037010855,
+    "General practice": 0.109699573233704,
+    "Mental health": 0.13282596675452205,
+    "Physiotherapy": 0.127259565209759
+  }
+}
